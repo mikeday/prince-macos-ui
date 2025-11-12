@@ -13,5 +13,10 @@ struct PrinceUIApp: App {
         WindowGroup {
             ContentView()
         }
+
+        Settings {
+            PreferencesView()
+        }
+        .windowResizability(.contentSize)
     }
 }
