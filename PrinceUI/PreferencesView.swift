@@ -3,6 +3,7 @@
 //  PrinceUI
 //
 //  Created by Michael Day on 10/11/2025.
+//  Copyright (C) 2025 YesLogic Pty. Ltd.
 //
 
 import SwiftUI
