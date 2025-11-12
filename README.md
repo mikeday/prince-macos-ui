@@ -38,10 +38,12 @@ PrinceUI provides an intuitive, Mac-native interface for Prince, making it easy 
 
 ## Requirements
 
-- **macOS**: 13.0 (Ventura) or later
+- **macOS**: 14.0 (Sonoma) or later
 - **Prince**: Prince HTML to PDF converter must be installed
   - Download from: https://www.princexml.com/download/
   - Typically installed via Homebrew: `brew install --cask prince`
+
+**Note:** PrinceUI works on both Intel and Apple Silicon Macs running macOS 14+.
 
 ## Installation
 
